@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    /* background-color: rgb(108, 110, 145); */
+    color:white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: rgb(235, 199, 199);
+    padding: 20px;
+    border-radius: 5px;
+    width: 50%;
+    max-width: 600px;
+}
+
+/* h1{
+     font-size: 32px; 
+     color: black;
+} */
+
+
+/* .container p{
+    color: black;
+} */
+.user-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: start;
+}
+
+.user-input-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+#user-input::placeholder {
+    /* color: #999;  */
+    color: #f9b17a;
+    /* font-style: italic; */
+}
+
+#user-input{
+    width: 80%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #f9b17a;
+}
+
+#search-btn{
+    padding: 0.4rem;
+    border-radius: 5px;
+    border: 1px solid #f9b17a; 
+    background-color: #f4af7a;
+    color: white; 
+}
+
+#search-btn:hover{
+    background-color: #f5c19a;
+    border-color: #edbb95;
+}
+
+.circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #f9b17a; 
+    /* border: 4px solid #299f5d; */
+    position:relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+    background: conic-gradient(#f9b17a var(--progress-degree, 0%), #676f9d 0%); 
+    /* background: conic-gradient(#f9b17a var(--progress-degree, 40%), #676f9d 0%);  */
+    /* background: conic-gradient(#299f5d var(--progress-degree, 0%), #283a2e 0%); */
+    flex-direction: column;
+}
+.circle span{
+    position: relative;
+    z-index: 2;
+}
+
+.progress{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.stats-cards{
+    margin-top: 32px;
+    margin-bottom: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+h4{
+    font-size: 16pxm;
+}
+
+.card{
+    /* background-color: rgb(230, 146, 44); */
+    background-color: #424769;
+    width: 40%;
+    max-width: 290px;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    min-height: 64px;
+    border-left: 4px solid #f9b17a;
+}
